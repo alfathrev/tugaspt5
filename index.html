@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Pranada Al Fath Refandra</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Pranada Al Fath Refandra</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="works.html">Works</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#contact" class="btn-outline">Contact</a>
+      </nav>
+        <button class="menu-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+    </div>
+  </header>
+
+  <main class="site-main container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">Hi — saya <span class="accent">alfathrev</span></h1>
+          <p class="hero-sub">Desainer & Frontend Developer yang membuat produk digital bersih, cepat, dan ramah pengguna.</p>
+          <div class="hero-cta">
+            <a class="btn-primary" href="works.html">Lihat Proyek</a>
+            <a class="btn-ghost" href="#contact">Hire me</a>
+          </div>
+          <ul class="meta">
+            <li><strong>Role</strong> UI / Frontend</li>
+            <li><strong>Location</strong> Kota Bandung, Negara Indonesia</li>
+          </ul>
+        </div>
+        <div class="hero-right">
+          <aside class="profile-card" aria-label="profile">
+            <img src="assets/images/fotoody.jpg" alt="Profile" class="profile-photo"/>
+            <div class="profile-overlay">
+              <h3>Pranada Al Fath Refandra</h3>
+              <p>UI / Frontend Developer</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-grid">
+        <article>
+          <h2>Tentang Saya</h2>
+          <p>Saya seorang pengembang antarmuka yang berfokus pada pengalaman pengguna dan performa.</p>
+          <ul>
+            <li>UI Design</li>
+            <li>Frontend Development (HTML/CSS/JS)</li>
+            <li>Prototyping</li>
+          </ul>
+        </article>
+        <aside>
+          <h3>Skill</h3>
+          <div class="skill"><label>HTML / CSS</label><div class="skill-bar"><span style="width:90%"></span></div></div>
+          <div class="skill"><label>JavaScript</label><div class="skill-bar"><span style="width:75%"></span></div></div>
+        </aside>
+      </div>
+    </section>
+
+  <section class="projects">
+    <h2>Proyek Terbaru</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-img"></div>
+        <div class="project-info">
+          <h3>Proyek 1</h3>
+          <p>Belum Ada Project Baru.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img"></div>
+        <div class="project-info">
+          <h3>Proyek 2</h3>
+          <p>Belum Ada Project Baru.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img"></div>
+        <div class="project-info">
+          <h3>Proyek 3</h3>
+          <p>Belum Ada Project Baru.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    <section id="community" class="section alt">
+      <h2>Komunitas & Kegiatan</h2>
+      <div class="community-grid">
+        <article class="community-card"><h4>Event Lokal</h4><p>Menjadi pembicara pada meetup komunitas desain.</p></article>
+        <article class="community-card"><h4>Open Source</h4><p>Kontributor library frontend dan template.</p></article>
+        <article class="community-card"><h4>Mentoring</h4><p>Membimbing junior designer & developer.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <form class="contact-form" action="#" onsubmit="alert('Form submit demo — ganti action untuk produksi'); return false;">
+          <label>Nama<input type="text" required placeholder="Nama lengkap"/></label>
+          <label>Email<input type="email" required placeholder="email@domain.com"/></label>
+          <label>Pesan<textarea rows="5" placeholder="Pesan..."></textarea></label>
+          <div style="display:flex; gap:12px; align-items:center;">
+            <button class="btn-primary" type="submit">Kirim</button>
+            <a class="btn-ghost" href="#">Download CV</a>
+          </div>
+        </form>
+
+        <aside class="contact-info">
+          <h3>Hubungi</h3>
+          <p>Email: <a href="mailto:pranadaalfath@gmail.com">pranadaalfath@gmail.com</a></p>
+          <div class="social-row">
+            <a href="https://www.instagram.com/alfathrev" target="_blank" rel="noopener noreferrer">Instagram</a> • 
+            <a href="https://www.linkedin.com/in/pranada-alfath-refandra" target="_blank" rel="noopener noreferrer">LinkedIn</a> • 
+            <a href="https://github.com/alfathrev" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>© <span id="year"></span> alfathrev — All rights reserved</p></div>
+  </footer>
+
+<script>
+const navToggle = document.getElementById('navToggle');
+const nav = document.getElementById('nav');
+
+if (navToggle && nav) {
+  navToggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    navToggle.classList.toggle('active');
+  });
+}
+</script>
+
+</body>
+</html>

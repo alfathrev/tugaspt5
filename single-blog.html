@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Membangun Aplikasi Clockdy dengan Flutter — Blog Detail</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">alfathrev</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="works.html">Works</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="index.html#contact" class="btn-outline">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main container">
+    <article class="single-blog">
+      <img src="assets/images/clockdy.png" alt="Aplikasi Clockdy">
+      <h1>Membangun Aplikasi Clockdy dengan Flutter</h1>
+      <p class="meta">Dipublikasikan pada 23 Oktober 2025 oleh <strong>Pranada Al Fath Refandra</strong></p>
+
+      <p><strong>Clockdy</strong> adalah aplikasi yang saya buat untuk membantu pengguna fokus belajar dengan sistem pengatur waktu belajar dan istirahat otomatis. Ide ini muncul ketika saya sering kehilangan fokus saat belajar karena tidak memiliki batas waktu yang jelas.</p>
+
+      <p>Aplikasi ini dibangun menggunakan <strong>Flutter</strong> karena saya ingin membuat proyek lintas platform yang bisa dijalankan di Android maupun desktop. Proses pengembangannya dimulai dengan mendesain antarmuka sederhana menggunakan <strong>Figma</strong>, kemudian diimplementasikan dengan layout <code>Column</code>, <code>Row</code>, dan <code>Container</code> di Flutter.</p>
+
+      <p>Fitur utama dari Clockdy meliputi:
+        <ul>
+          <li>⏰ Timer belajar dengan alarm notifikasi</li>
+          <li>☕ Mode istirahat otomatis setelah waktu belajar habis</li>
+          <li>📊 Pelacakan total durasi belajar</li>
+          <li>🕐 Tampilan jam real-time</li>
+        </ul>
+      </p>
+
+      <p>Salah satu tantangan yang saya hadapi adalah pengaturan warna tema aplikasi. Awalnya saya menggunakan <code>Color.fromARGB</code> pada <code>primarySwatch</code> yang menyebabkan error. Setelah mencari solusi, saya menggantinya dengan <code>MaterialColor</code> custom agar bisa tetap mendukung mode warna dinamis.</p>
+
+      <p>Melalui proyek ini, saya belajar banyak hal tentang <strong>UI/UX</strong>, manajemen state di Flutter, dan cara membuat pengalaman pengguna yang lebih fokus dan produktif. Clockdy menjadi salah satu titik awal saya memahami dunia pengembangan aplikasi mobile.</p>
+
+      <blockquote>“Satu baris kode kecil bisa mengubah kebiasaan besar.”</blockquote>
+
+      <p>Ke depannya, saya berencana menambahkan fitur statistik mingguan, sinkronisasi cloud, serta integrasi dengan Google Calendar agar pengguna bisa mengatur jadwal belajar mereka dengan lebih pintar.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Pranada Al Fath Refandra — All rights reserved</p>
+    </div>
+  </footer>
+
+<script>
+const navToggle = document.getElementById('navToggle');
+const nav = document.getElementById('nav');
+if (navToggle && nav) {
+  navToggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    navToggle.classList.toggle('active');
+  });
+}
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

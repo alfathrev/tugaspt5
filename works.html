@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Works</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">alfathrev</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="works.html" class="active">Works</a>
+        <a href="blog.html">Blog</a>
+        <a href="index.html#contact" class="btn-outline">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main container">
+    <section class="section">
+      <h1>My Works</h1>
+      <p>Kumpulan proyek dan karya digital yang pernah saya kerjakan.</p>
+
+      <div class="projects-grid">
+        
+        
+        <article class="project-card">
+          <img src="assets/images/download (4).jpg" alt="SISPRO-TAGIH">
+          <div class="project-body">
+            <h3>SISPRO-TAGIH</h3>
+            <p>Sistem Protokoler dan Dokumentasi Cerdas berbasis AI, geolokasi, dan integrasi harian untuk mendukung tugas Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Tegal.</p>
+          </div>
+        </article>
+
+        
+        <article class="project-card">
+          <img src="assets/images/gambar 2.jpg" alt="SIMJAD-PIM">
+          <div class="project-body">
+            <h3>SIMJAD-PIM</h3>
+            <p>Sistem Manajemen Jadwal dan Dokumentasi Kegiatan Pimpinan Daerah berbasis web yang membantu pengelolaan kegiatan pimpinan secara efisien dan terstruktur.</p>
+          </div>
+        </article>
+
+        
+        <article class="project-card">
+          <img src="assets/images/UI CLOCKDY 1.png" alt="Clockdy App">
+          <div class="project-body">
+            <h3>Clockdy</h3>
+            <p>Aplikasi fokus belajar berbasis Flutter dengan fitur timer belajar, jeda istirahat otomatis, pelacakan durasi, dan tampilan jam digital minimalis.</p>
+          </div>
+        </article>
+
+        
+        <article class="project-card">
+          <img src="assets/images/inputfield.jpg" alt="MINDMATE">
+          <div class="project-body">
+            <h3>MINDMATE</h3>
+            <p>Aplikasi kesehatan mental berbasis AI yang berfokus pada pemantauan emosi, journaling harian, dan rekomendasi aktivitas positif.</p>
+          </div>
+        </article>
+
+        
+        <article class="project-card">
+          <img src="assets/images/UIVALORANT.jpg" alt="SIGAP-KOMANDAN">
+          <div class="project-body">
+            <h3>SIGAP-KOMANDAN</h3>
+            <p>Sistem Informasi dan Koordinasi Kegiatan Pimpinan berbasis web dengan integrasi dashboard analitik, notifikasi, dan pelaporan aktivitas real-time.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> alfathrev — All rights reserved</p>
+    </div>
+  </footer>
+
+<script>
+const navToggle = document.getElementById('navToggle');
+const nav = document.getElementById('nav');
+if (navToggle && nav) {
+  navToggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    navToggle.classList.toggle('active');
+  });
+}
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

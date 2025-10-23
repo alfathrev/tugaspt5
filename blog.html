@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">alfathrev</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="works.html">Works</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="index.html#contact" class="btn-outline">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main container">
+    <section class="section">
+      <h1>Marvel Blog</h1>
+      <p>Artikel, teori, dan fakta menarik seputar dunia Marvel Cinematic Universe (MCU).</p>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="assets/images/4k-ironman-2j.jpg" alt="Iron Man Legacy">
+          <div class="project-body">
+            <h3><a href="single-blog.html">Warisan Iron Man di MCU</a></h3>
+            <p>Bagaimana pengorbanan Tony Stark membentuk arah masa depan Marvel Universe setelah Avengers: Endgame.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/4k-spiderman-punching-pose-pldtgcv0s70pp654.jpg" alt="Spider-Man Multiverse">
+          <div class="project-body">
+            <h3><a href="single-blog.html">Rahasia Multiverse Spider-Man</a></h3>
+            <p>Mengulik teori di balik munculnya tiga Spider-Man dalam satu layar dan dampaknya bagi timeline MCU.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/THOR-LOVE-AND-THUNDER-UPDATE.avif" alt="Thor Love and Thunder">
+          <div class="project-body">
+            <h3><a href="single-blog.html">Evolusi Thor: Dewa Petir yang Penuh Emosi</a></h3>
+            <p>Dari dewa sombong menjadi sosok yang menemukan arti sejati dari kekuatan dan cinta.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/l-intro-1622826186.jpg" alt="Loki TVA">
+          <div class="project-body">
+            <h3><a href="single-blog.html">Loki dan TVA: Siapa Pengendali Waktu Sebenarnya?</a></h3>
+            <p>Serial Loki membuka bab baru tentang multiverse dan konsep “varian” yang mengguncang tatanan MCU.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/wallpapersden.com_black-panther-wakanda-forever-hd-trinity_1920x1080.jpg" alt="Black Panther">
+          <div class="project-body">
+            <h3><a href="single-blog.html">Wakanda Forever: Melanjutkan Warisan T’Challa</a></h3>
+            <p>Kisah di balik layar film Black Panther 2 dan bagaimana kru Marvel menghormati mendiang Chadwick Boseman.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/wp11522254.jpg" alt="Secret Wars">
+          <div class="project-body">
+            <h3><a href="single-blog.html">Avengers: Menuju Secret Wars</a></h3>
+            <p>Pertempuran besar berikutnya di MCU semakin dekat. Apa yang akan terjadi setelah Kang Dynasty?</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> alfathrev — All rights reserved</p>
+    </div>
+  </footer>
+
+<script>
+const navToggle = document.getElementById('navToggle');
+const nav = document.getElementById('nav');
+
+if (navToggle && nav) {
+  navToggle.addEventListener('click', () => {
+    nav.classList.toggle('open');
+    navToggle.classList.toggle('active');
+  });
+}
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
